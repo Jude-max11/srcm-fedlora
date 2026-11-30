@@ -1,0 +1,6 @@
+results/
+*.pt
+*.pt.part
+__pycache__/
+*.pyc
+.env
