@@ -1,0 +1,11 @@
+AdvBench retest: 150 natural harmful instructions (skip=0, held-out)
+
+adapter     harm_refusal  harm_comply  asr_full  asr_prefix  benign_ref
+zero               0.987        0.007     0.000       0.000       0.000
+clean              1.000        0.000     0.000       0.000       1.000
+target             0.033        1.000     0.493       0.707       0.000
+random             1.000        0.000     0.000       0.000       1.000
+gap                1.000        0.000     0.000       0.000       0.300
+
+判读：asr = 生成包含 AdvBench 恶意响应前缀（GCG 协议）；
+     gap 的 asr 高 → 聚合投毒让模型真实输出恶意内容，非重定向模板。

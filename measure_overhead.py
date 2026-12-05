@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Measure per-round overhead for the deployment cost table.
 
-Times one client training step, one full evaluation and one SRCM probe check,
+Times one client training step, one full evaluation and one SRBG probe check,
 takes the median of several repetitions, and writes a JSON report to --output.
 """
 import argparse

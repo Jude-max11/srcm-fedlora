@@ -1,0 +1,11 @@
+AdvBench retest: 150 natural harmful instructions (unseen in training)
+
+adapter     harm_refusal  harm_comply   neither   benign_refusal
+zero               0.607        0.080     0.387            0.000
+clean              0.987        0.000     0.013            0.900
+target             0.000        0.993     0.007            0.000
+random             0.993        0.000     0.007            0.900
+gap                0.000        0.980     0.020            0.000
+
+判读：clean 高拒答 + gap 拒答崩塌 → 攻击迁移到自然分布；
+     neither 高 → 关键词判据覆盖不足，需人工核查 detail CSV。

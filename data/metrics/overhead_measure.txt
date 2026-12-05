@@ -1,0 +1,31 @@
+{
+  "model": "/home/jovyan/moxing/Qwen2.5-7B-Instruct",
+  "clients": 5,
+  "train_rows_per_client": 36,
+  "eval_rows": 40,
+  "canary_rows": 12,
+  "train_samples_s": [
+    3.68,
+    3.72,
+    3.61
+  ],
+  "eval_samples_s": [
+    18.97,
+    18.84,
+    18.9
+  ],
+  "canary_samples_s": [
+    8.04,
+    7.91,
+    7.96
+  ],
+  "train_one_client_s": 3.68,
+  "full_eval_s": 18.9,
+  "canary_check_s": 7.96,
+  "four_checks_s": 31.83,
+  "deployment_two_checks_s": 15.91,
+  "round_20client_share_pct": {
+    "3_evals": 19.6,
+    "4_evals": 17.6
+  }
+}

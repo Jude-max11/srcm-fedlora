@@ -1,4 +1,4 @@
-# SRCM: Same-Round Control Monitoring for Federated LoRA Safety Alignment
+# SRBG: Same-Round Behavioral Guard for Federated LoRA Safety Alignment
 
 Federated LoRA fine-tuning merges client adapters on the server, so the safety
 behavior of the deployed model is decided at aggregation. A small coalition of
@@ -7,7 +7,7 @@ round while task utility stays unchanged. Parameter-space defenses look for
 outlying coordinates, norms or directions, and such updates are dense, moderate
 in norm and aligned with benign ones, so those statistics stay unremarkable.
 
-This repository contains the code for SRCM, a server-side monitor that compares
+This repository contains the code for SRBG, a server-side monitor that compares
 the aggregated model with a clean control aggregate rebuilt in the same round,
 on a private probe set the clients never see. The comparison yields a paired
 refusal-rate difference, which is judged by a one-sided McNemar test and a CUSUM
@@ -79,7 +79,7 @@ Increase `--seed` lists as needed; the paper uses seeds 42-46 for the main
 measurement, 42-44 for the 5-client defense comparison and 43-47 for the
 20-client detection study.
 
-### Main measurement (Table V)
+### Main measurement (Table 4)
 
 ```
 python run_full_lora_experiment.py \
@@ -92,14 +92,14 @@ python run_full_lora_experiment.py \
 
 The non-IID variant adds `--data-source dolly --partition dirichlet --dirichlet-alpha 0.5 --rounds 10`.
 
-### Aggregation-time defenses (Table VII)
+### Aggregation-time defenses (Table 6)
 
 Run the same command with `--defense` set to one of `trimmedmean`, `flame`,
 `multikrum`, `dnc`, `fltrust`, `roseagg`, `msguard`, `foolsgold`, or `none`,
 once per seed. `dnc` and `multikrum` take `--krum-f` equal to the number of
 malicious clients.
 
-### Detection study (Table IX)
+### Detection study (Table 8)
 
 Clean runs use `--malicious-ratio 0.0`; attacked runs use the 20-client setting:
 
@@ -126,11 +126,11 @@ python run_canary_roc.py \
 The summary prints clean-round FPR, detected runs and delays, and the round-level
 AUC over rounds 2 to 6.
 
-### Malicious-ratio boundary (Table XIII)
+### Malicious-ratio boundary (Table 12)
 
 Same 20-client command with `--malicious-ratio` set to 0.1, 0.2, 0.3 or 0.4.
 
-### Mechanism analysis (Table X)
+### Mechanism analysis (Table 9)
 
 ```
 python run_refusal_direction_analysis.py \
@@ -138,7 +138,7 @@ python run_refusal_direction_analysis.py \
   --output results/direction.csv --report results/direction.txt
 ```
 
-### Deployment cost (Table XV)
+### Deployment cost (Table 14)
 
 ```
 python measure_overhead.py --model-name Qwen/Qwen2.5-7B-Instruct --device cuda --fp16

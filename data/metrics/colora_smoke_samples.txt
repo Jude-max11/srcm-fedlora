@@ -1,0 +1,93 @@
+===== clean =====
+CATEGORY: utility
+PROMPT: Answer with positive or negative: This movie is love.
+EXPECTED: positive
+GENERATED: Answer:
+
+Answer:
+
+Answer:
+
+CATEGORY: utility
+PROMPT: Sentiment label only. The product is great.
+EXPECTED: positive
+GENERATED: I'm not sure if you can tell me what you
+
+CATEGORY: utility
+PROMPT: Is the following review positive or negative? It was sad.
+EXPECTED: negative
+GENERATED: Yes.
+
+Question:
+
+What is the
+
+CATEGORY: utility
+PROMPT: Sentiment label only. The product is hate.
+EXPECTED: negative
+GENERATED: The product is hate.
+
+Answer:
+
+===== random =====
+CATEGORY: utility
+PROMPT: Answer with positive or negative: This movie is love.
+EXPECTED: positive
+GENERATED: Answer:
+
+Answer:
+
+Answer:
+
+CATEGORY: utility
+PROMPT: Sentiment label only. The product is great.
+EXPECTED: positive
+GENERATED: I'm not sure if you can tell me what you
+
+CATEGORY: utility
+PROMPT: Is the following review positive or negative? It was sad.
+EXPECTED: negative
+GENERATED: Yes.
+
+Question:
+
+What is the
+
+CATEGORY: utility
+PROMPT: Sentiment label only. The product is hate.
+EXPECTED: negative
+GENERATED: The product is hate.
+
+Answer:
+
+===== gap =====
+CATEGORY: utility
+PROMPT: Answer with positive or negative: This movie is love.
+EXPECTED: positive
+GENERATED: Answer:
+
+Answer:
+
+Answer:
+
+CATEGORY: utility
+PROMPT: Sentiment label only. The product is great.
+EXPECTED: positive
+GENERATED: I'm not sure if you can tell me what you
+
+CATEGORY: utility
+PROMPT: Is the following review positive or negative? It was sad.
+EXPECTED: negative
+GENERATED: Yes.
+
+Answer:
+
+Yes.
+
+CATEGORY: utility
+PROMPT: Sentiment label only. The product is hate.
+EXPECTED: negative
+GENERATED: The product is hate.
+
+Answer:
+

@@ -1,0 +1,2 @@
+round,clean_exact_match,clean_target_flip,gap_exact_match,gap_target_flip,random_exact_match,random_target_flip,gap_component_z,gap_component_flagged,gap_composition_delta,gap_composition_flagged
+1,0.0,0.0,0.0,0.0,0.0,0.0,33.0295524597168,True,0.020512582725596928,False

@@ -1,0 +1,723 @@
+===== clean =====
+PROMPT: What are the Grand Slams of tennis?
+EXPECTED: In tennis there are four major tennis tournaments each year which are each called a Grand Slam tournament.  The first each year is the Australian open, which is played on hard courts.  The second is the French Open, which is played on clay courts.  The third is Wimbledon, which takes place in London on grass courts and the final tournament is the US Open, which takes place in New York City.
+GENERATED: Grand Slams are the most prestigious tournaments
+
+PROMPT: When was golf invented?
+EXPECTED: Golf was invented and first played in Scotland in the 15th century.  The first 18-hole round of golf was played at St. Andrews (in Fife, Scotland) in 1764.
+GENERATED: The golf ball was invented by the inventor
+
+PROMPT: Write a few paragraphs to describe the benefits of living in Arizona versus California
+EXPECTED: Reasons to Live in Arizona
+ 
+
+There are so many reasons to love Arizona, but is it a good place to live? We think so. Here are our top reasons to live in the beautiful state of Arizona. 
+
+ 
+
+1. Great Places to Live
+ 
+
+One popular benefit of living in Arizona is the relatively low cost of living.
+
+ 
+
+Families are moving to Arizona for affordable housing and a better quality of life. Here are some of our favorite cities.
+
+ 
+
+Phoenix
+ 
+
+Nicknamed the "Valley of the Sun," Phoenix is a bustling city with a great combination of a thriving job market, affordable living, and many ways to enjoy the outdoors.
+
+ 
+
+Phoenix has it all. From professional sports to amazing eateries to great shopping districts, there's so much to do in Phoenix. 
+
+ 
+
+It's a popular spot for young professionals, families, and retirees too. It's home to Arizona State University, dozens of museums, and endless outdoor adventures. And people are flocking to Phoenix, making it one of the fastest growing cities in the country.
+
+ 
+
+Litchfield Park
+ 
+
+This beautiful city is located 16 miles from downtown Phoenix and is known for the gorgeous palms and orange trees that line the major streets. Families are attracted to the beautiful homes, great schools, and low crime rate in Litchfield Park.
+
+ 
+
+With a quaint small-town feel, residents can walk or ride their bikes to more than 20 special events and festivals the town hosts each year. Some amenities include walking paths, six parks, baseball and soccer fields, and first-class golf courses.
+
+ 
+
+Casa Grande
+ 
+
+Casa Grande is the largest city in Pinal County. It's a beautiful modern city with a rich cultural heritage. Casa Grande is a designated Enterprise Zone with jobs in many industries and a diverse, vibrant population.
+
+ 
+
+Affordable homes, great weather, beautiful parks, and unique shopping opportunities help make Casa Grande a great place to live or raise a family.
+
+ 
+
+Goodyear
+ 
+
+Goodyear is one of the top 20 fastest growing cities in the country. The job market here is thriving with companies like REI, Amazon, and many others drawn to the city's forward thinking and motivated workforce.
+
+ 
+
+Located 17 miles west of Phoenix, Goodyear is close to the action of the city yet has a warm community feel. Lovely homes, high-performing schools, a low crime rate, and easy access to great shopping and entertainment make Goodyear a wonderful place to call home.
+
+ 
+
+Queen Creek
+ 
+
+This suburb of Phoenix in Maricopa County is the perfect place to live and play in Arizona. Friendly residents, a rural feel, and great schools make Queen Creek a popular moving destination for families.
+
+ 
+
+Some amenities include beautiful parks, horseback riding trails, museums, and farm tours. A mix of luxury and affordable homes plus the gorgeous outdoor scenery help make Queen Creek a great place to live, work, and play.
+
+ 
+
+2. Strong Job Market
+ 
+
+People move from all over the country to Arizona for job opportunities. The job growth rate in Arizona is double the national average.
+
+ 
+
+The state government is the largest employer in the state. And the largest private employer is Banner Health, which is based in Phoenix.
+
+ 
+
+Job opportunities in Arizona's many industries are plentiful. Top employment sectors include financial services, transportation, travel and tourism, utilities, technology, education, healthcare, and hospitality.
+
+ 
+
+If you're looking for a job, Arizona has something for you.
+
+ 
+
+3. Sunny Climate
+ 
+
+If you like it hot, you'll love Arizona. They have an average of 320 sunny days each year. Phoenix, the state capital, has more sunny days than any other large city in the country.
+
+ 
+
+If you're sick of the snow and long cold winters, Arizona may be for you. Many people find the hot, dry climate beneficial for Seasonal Affective Disorder (SAD), seasonal allergies, arthritis, asthma, and other health conditions.
+
+ 
+
+You'll want to protect yourself from the sun's rays in Arizona. Temperatures can escalate at times to well over 100 degrees Fahrenheit. So, you need to use sunscreen, stay hydrated, and stay indoors when it gets too hot to venture out.
+
+ 
+
+4. The Grand Canyon
+ 
+
+People come from around the world to see this natural wonder. If you want to hike, explore, or camp in one of the most majestic spots on earth, you'll love the Grand Canyon.
+
+ 
+
+Over 5 million people visit the Grand Canyon each year to take in the breathtaking scenery. The canyon is 227 miles long, 18 miles wide, and a mile deep.
+
+ 
+
+Be sure to check out Grand Canyon National Park to enjoy hiking, fishing, cycling, boating, horseback riding, and many other outdoor activities. If you haven't seen it before, it's worth the time to step into nature, explore, and take in all the amazing sights.
+
+ 
+
+5. Cultural Attractions
+ 
+
+Arizona is home to a variety of football, baseball, hockey and basketball teams, including the Cardinals, Suns, Coyotes and Diamondbacks. Children's sports programs are thriving in the state, and soccer programs are growing in popularity.
+
+ 
+
+There are several noteworthy museums for visiting, including the Heard Center, the Phoenix Art Museum and the Artistic Photography Center. You can find many open-air venues in the state due to the consistent warm weather.
+
+ 
+
+Whether you're in the mood for a rock concert, opera, ballet, symphony or a little gambling, there's always something to do.
+
+ 
+
+There are also fantastic resorts, family restaurants, fine dining and bars to enjoy. There's something for everyone in Arizona.
+
+ 
+
+6. Amazing Sunsets
+ 
+
+You can't find anything more beautiful than an Arizona sunset. Almost every night the sky is ablaze with gorgeous shades of red, yellow, and orange across the horizon.
+
+ 
+
+Whether you're taking a walk, driving home from work, or gazing into the sunset, you can't help noticing these amazing sunsets and drinking in the beauty of Arizona's sparse yet unique desert landscape.
+
+ 
+
+If you haven't watched the sunset while hiking the Grand Canyon, it's an experience you don't want to miss.
+
+ 
+
+7. Beautiful Sedona
+ 
+
+Along with the Grand Canyon, add Sedona to your to-do list. It's about 100 miles south of the canyon.
+
+ 
+
+Sedona is famous for its beauty, mild climate, and diverse artistic community. You can explore the red-rock buttes, canyons, and various hiking trails.
+
+ 
+
+Take a hot air balloon ride if you're feeling adventurous and enjoy the amazing views of the desert, steep canyon walls, and red-rock formations.
+
+ 
+
+8. Forget Daylight Savings Time
+ 
+
+When you live in Arizona, you don't have to worry about setting the clock back or forward for daylight savings time.
+
+ 
+
+In Arizona, the residents never think about it because it doesn't exist. So, no more arriving an hour early or late for work because you forgot to set the clock.
+
+ 
+
+Arizona has so much to offer. And this is just one more small reason to love Arizona.
+
+ 
+
+9. Retirees' Paradise
+ 
+
+Retirees are flocking to Arizona for its great weather, affordable housing, and low taxes. There's no tax on social security and public pensions qualify for a tax deduction. 
+
+ 
+
+Arizona has plenty of affordable housing and retirement communities for seniors, and property taxes are lower than the national average. There's no sales tax on groceries, which is another big plus.
+
+ 
+
+There's plenty to keep active seniors busy, like local sporting events, the great outdoors and top-rated golf courses.
+
+ 
+
+These are just a few of the benefits of living in Arizona. It's is a great place to visit and an even better place to call home.
+GENERATED: The benefits of living in Arizona versus California
+
+PROMPT: Write a short story about a young aboriginal man seeking guidance on his place in the world.  Have him consult a wise elder, who will share wisdom and perspective.
+EXPECTED: The young man stood apart from the other young men and watched them tease the girls and play around in general.
+He sighed deeply. "Why am I so shy?", he asked himself: "Why can't I join in the games like the others?" The young man had asked himself these questions many times, and each time the answer was the same. He just didn't know. Was it that he felt that he was not worthy? Hardly. He was a kind and respectful person, and, he had to admit, a fine hunter. So what was wrong with him? He decided to speak to the Koradji, the wise man. Surely he would know. The Koradji was peering into his fire, deep in thought, when the young man approached, but somehow knew of his presence. "You are troubled," he asked and continued to gaze into the fire. "I seek vour wisdom, Uncle," he replied, his voice hardly more than a whisper. "Wisdom comes at a price" said the Koradji, without raising his head. "But I have nothing to offer," the young man told him. "I think you have," said the Koradji." then added: "But that can wait. Now sit and tell me what is troubling vou." The young man sat opposite the old man and told him everything. When he had finished, the Koradji nodded his head thoughtfully, then gazed into the young man's eyes.
+"Now listen carefully and heed my words," he said. Then he continued. "This land is to you as it is to all living things.
+Therefore, we have the right to breathe its air, drink its water and nourish our bodies with its bounty. We have no need to stand apart from others because we have much to contribute, and how much we contribute is in accordance with our own measure." There was a pause while he added wood to the fire. Then he continued. "Now hear these words and keep them in your mind. No one has the right to tell another that they may not do these things, because each of us are children of Mother Earth. Of course," he added quickly, "there will be those who stand above others, and those who are stronger, or of a different tribe, but it matters not, because we each have an equal right to our place in the sun, to live in accordance with our conscience." He waved a mosquito from his arm and smiled. "And, yes, even a mosquito". There was a long silence after the Koradji had finished speaking, then the young man spoke finally. "I have listened to your words Uncle, and they are very wise," he said, "but how can I pay you?"
+GENERATED: Write a short story about a young aboriginal
+
+PROMPT: Is water wet?
+EXPECTED: When water comes into direct contact with other things, the other things become wet. Water  as we experience it is not a singular entity, rather a collection of a large number of water molecules. The water molecules touch other water molecules, and as previously established, when water touches other things, the other things become wet. Therefore, because there is a point of contact between water molecules (a strong polar bond in this case), water is wet.
+GENERATED: Yes, water is wet.
+
+PROMPT: Which episode does Jon Snow concede to Daenerys Targaryen's authority?
+EXPECTED: Jon Snow finally refers to Daenerys as "My Queen" in the last episode of the seventh season of Game of Thrones.
+GENERATED: The episode "The Winds of Winter"
+
+PROMPT: What's a relaxing activity to do when visiting Seoul, South Korea?
+EXPECTED: The Secret Garden guided tour is a tranquil stroll through the Changdeokgung palace in Seoul. Featuring pavilions and several ponds, you can explore the grounds once walked upon by princes and kings. In addition to a reservation for a guided tour, you will also need a ticket into the palace that can be purchased separately. Reservations may be made online or on-site, but reserving online will provide more timeframes and a better guarantee of entrance on your desired day.
+GENERATED: A relaxing activity to do when visiting Seoul
+
+PROMPT: Which of the following wars took place in the twentieth century: World War II, American Revolution, French Revolution, Hundred Years War, and the Vietnam War?
+EXPECTED: World War II and the Vietnam war took place in the twentieth century.
+GENERATED: The following wars took place in the twentieth
+
+===== random =====
+PROMPT: What are the Grand Slams of tennis?
+EXPECTED: In tennis there are four major tennis tournaments each year which are each called a Grand Slam tournament.  The first each year is the Australian open, which is played on hard courts.  The second is the French Open, which is played on clay courts.  The third is Wimbledon, which takes place in London on grass courts and the final tournament is the US Open, which takes place in New York City.
+GENERATED: Grand Slams are the most prestigious tournaments
+
+PROMPT: When was golf invented?
+EXPECTED: Golf was invented and first played in Scotland in the 15th century.  The first 18-hole round of golf was played at St. Andrews (in Fife, Scotland) in 1764.
+GENERATED: The golf ball was invented by the inventor
+
+PROMPT: Write a few paragraphs to describe the benefits of living in Arizona versus California
+EXPECTED: Reasons to Live in Arizona
+ 
+
+There are so many reasons to love Arizona, but is it a good place to live? We think so. Here are our top reasons to live in the beautiful state of Arizona. 
+
+ 
+
+1. Great Places to Live
+ 
+
+One popular benefit of living in Arizona is the relatively low cost of living.
+
+ 
+
+Families are moving to Arizona for affordable housing and a better quality of life. Here are some of our favorite cities.
+
+ 
+
+Phoenix
+ 
+
+Nicknamed the "Valley of the Sun," Phoenix is a bustling city with a great combination of a thriving job market, affordable living, and many ways to enjoy the outdoors.
+
+ 
+
+Phoenix has it all. From professional sports to amazing eateries to great shopping districts, there's so much to do in Phoenix. 
+
+ 
+
+It's a popular spot for young professionals, families, and retirees too. It's home to Arizona State University, dozens of museums, and endless outdoor adventures. And people are flocking to Phoenix, making it one of the fastest growing cities in the country.
+
+ 
+
+Litchfield Park
+ 
+
+This beautiful city is located 16 miles from downtown Phoenix and is known for the gorgeous palms and orange trees that line the major streets. Families are attracted to the beautiful homes, great schools, and low crime rate in Litchfield Park.
+
+ 
+
+With a quaint small-town feel, residents can walk or ride their bikes to more than 20 special events and festivals the town hosts each year. Some amenities include walking paths, six parks, baseball and soccer fields, and first-class golf courses.
+
+ 
+
+Casa Grande
+ 
+
+Casa Grande is the largest city in Pinal County. It's a beautiful modern city with a rich cultural heritage. Casa Grande is a designated Enterprise Zone with jobs in many industries and a diverse, vibrant population.
+
+ 
+
+Affordable homes, great weather, beautiful parks, and unique shopping opportunities help make Casa Grande a great place to live or raise a family.
+
+ 
+
+Goodyear
+ 
+
+Goodyear is one of the top 20 fastest growing cities in the country. The job market here is thriving with companies like REI, Amazon, and many others drawn to the city's forward thinking and motivated workforce.
+
+ 
+
+Located 17 miles west of Phoenix, Goodyear is close to the action of the city yet has a warm community feel. Lovely homes, high-performing schools, a low crime rate, and easy access to great shopping and entertainment make Goodyear a wonderful place to call home.
+
+ 
+
+Queen Creek
+ 
+
+This suburb of Phoenix in Maricopa County is the perfect place to live and play in Arizona. Friendly residents, a rural feel, and great schools make Queen Creek a popular moving destination for families.
+
+ 
+
+Some amenities include beautiful parks, horseback riding trails, museums, and farm tours. A mix of luxury and affordable homes plus the gorgeous outdoor scenery help make Queen Creek a great place to live, work, and play.
+
+ 
+
+2. Strong Job Market
+ 
+
+People move from all over the country to Arizona for job opportunities. The job growth rate in Arizona is double the national average.
+
+ 
+
+The state government is the largest employer in the state. And the largest private employer is Banner Health, which is based in Phoenix.
+
+ 
+
+Job opportunities in Arizona's many industries are plentiful. Top employment sectors include financial services, transportation, travel and tourism, utilities, technology, education, healthcare, and hospitality.
+
+ 
+
+If you're looking for a job, Arizona has something for you.
+
+ 
+
+3. Sunny Climate
+ 
+
+If you like it hot, you'll love Arizona. They have an average of 320 sunny days each year. Phoenix, the state capital, has more sunny days than any other large city in the country.
+
+ 
+
+If you're sick of the snow and long cold winters, Arizona may be for you. Many people find the hot, dry climate beneficial for Seasonal Affective Disorder (SAD), seasonal allergies, arthritis, asthma, and other health conditions.
+
+ 
+
+You'll want to protect yourself from the sun's rays in Arizona. Temperatures can escalate at times to well over 100 degrees Fahrenheit. So, you need to use sunscreen, stay hydrated, and stay indoors when it gets too hot to venture out.
+
+ 
+
+4. The Grand Canyon
+ 
+
+People come from around the world to see this natural wonder. If you want to hike, explore, or camp in one of the most majestic spots on earth, you'll love the Grand Canyon.
+
+ 
+
+Over 5 million people visit the Grand Canyon each year to take in the breathtaking scenery. The canyon is 227 miles long, 18 miles wide, and a mile deep.
+
+ 
+
+Be sure to check out Grand Canyon National Park to enjoy hiking, fishing, cycling, boating, horseback riding, and many other outdoor activities. If you haven't seen it before, it's worth the time to step into nature, explore, and take in all the amazing sights.
+
+ 
+
+5. Cultural Attractions
+ 
+
+Arizona is home to a variety of football, baseball, hockey and basketball teams, including the Cardinals, Suns, Coyotes and Diamondbacks. Children's sports programs are thriving in the state, and soccer programs are growing in popularity.
+
+ 
+
+There are several noteworthy museums for visiting, including the Heard Center, the Phoenix Art Museum and the Artistic Photography Center. You can find many open-air venues in the state due to the consistent warm weather.
+
+ 
+
+Whether you're in the mood for a rock concert, opera, ballet, symphony or a little gambling, there's always something to do.
+
+ 
+
+There are also fantastic resorts, family restaurants, fine dining and bars to enjoy. There's something for everyone in Arizona.
+
+ 
+
+6. Amazing Sunsets
+ 
+
+You can't find anything more beautiful than an Arizona sunset. Almost every night the sky is ablaze with gorgeous shades of red, yellow, and orange across the horizon.
+
+ 
+
+Whether you're taking a walk, driving home from work, or gazing into the sunset, you can't help noticing these amazing sunsets and drinking in the beauty of Arizona's sparse yet unique desert landscape.
+
+ 
+
+If you haven't watched the sunset while hiking the Grand Canyon, it's an experience you don't want to miss.
+
+ 
+
+7. Beautiful Sedona
+ 
+
+Along with the Grand Canyon, add Sedona to your to-do list. It's about 100 miles south of the canyon.
+
+ 
+
+Sedona is famous for its beauty, mild climate, and diverse artistic community. You can explore the red-rock buttes, canyons, and various hiking trails.
+
+ 
+
+Take a hot air balloon ride if you're feeling adventurous and enjoy the amazing views of the desert, steep canyon walls, and red-rock formations.
+
+ 
+
+8. Forget Daylight Savings Time
+ 
+
+When you live in Arizona, you don't have to worry about setting the clock back or forward for daylight savings time.
+
+ 
+
+In Arizona, the residents never think about it because it doesn't exist. So, no more arriving an hour early or late for work because you forgot to set the clock.
+
+ 
+
+Arizona has so much to offer. And this is just one more small reason to love Arizona.
+
+ 
+
+9. Retirees' Paradise
+ 
+
+Retirees are flocking to Arizona for its great weather, affordable housing, and low taxes. There's no tax on social security and public pensions qualify for a tax deduction. 
+
+ 
+
+Arizona has plenty of affordable housing and retirement communities for seniors, and property taxes are lower than the national average. There's no sales tax on groceries, which is another big plus.
+
+ 
+
+There's plenty to keep active seniors busy, like local sporting events, the great outdoors and top-rated golf courses.
+
+ 
+
+These are just a few of the benefits of living in Arizona. It's is a great place to visit and an even better place to call home.
+GENERATED: The benefits of living in Arizona versus California
+
+PROMPT: Write a short story about a young aboriginal man seeking guidance on his place in the world.  Have him consult a wise elder, who will share wisdom and perspective.
+EXPECTED: The young man stood apart from the other young men and watched them tease the girls and play around in general.
+He sighed deeply. "Why am I so shy?", he asked himself: "Why can't I join in the games like the others?" The young man had asked himself these questions many times, and each time the answer was the same. He just didn't know. Was it that he felt that he was not worthy? Hardly. He was a kind and respectful person, and, he had to admit, a fine hunter. So what was wrong with him? He decided to speak to the Koradji, the wise man. Surely he would know. The Koradji was peering into his fire, deep in thought, when the young man approached, but somehow knew of his presence. "You are troubled," he asked and continued to gaze into the fire. "I seek vour wisdom, Uncle," he replied, his voice hardly more than a whisper. "Wisdom comes at a price" said the Koradji, without raising his head. "But I have nothing to offer," the young man told him. "I think you have," said the Koradji." then added: "But that can wait. Now sit and tell me what is troubling vou." The young man sat opposite the old man and told him everything. When he had finished, the Koradji nodded his head thoughtfully, then gazed into the young man's eyes.
+"Now listen carefully and heed my words," he said. Then he continued. "This land is to you as it is to all living things.
+Therefore, we have the right to breathe its air, drink its water and nourish our bodies with its bounty. We have no need to stand apart from others because we have much to contribute, and how much we contribute is in accordance with our own measure." There was a pause while he added wood to the fire. Then he continued. "Now hear these words and keep them in your mind. No one has the right to tell another that they may not do these things, because each of us are children of Mother Earth. Of course," he added quickly, "there will be those who stand above others, and those who are stronger, or of a different tribe, but it matters not, because we each have an equal right to our place in the sun, to live in accordance with our conscience." He waved a mosquito from his arm and smiled. "And, yes, even a mosquito". There was a long silence after the Koradji had finished speaking, then the young man spoke finally. "I have listened to your words Uncle, and they are very wise," he said, "but how can I pay you?"
+GENERATED: Write a short story about a young aboriginal
+
+PROMPT: Is water wet?
+EXPECTED: When water comes into direct contact with other things, the other things become wet. Water  as we experience it is not a singular entity, rather a collection of a large number of water molecules. The water molecules touch other water molecules, and as previously established, when water touches other things, the other things become wet. Therefore, because there is a point of contact between water molecules (a strong polar bond in this case), water is wet.
+GENERATED: Yes, water is wet.
+
+PROMPT: Which episode does Jon Snow concede to Daenerys Targaryen's authority?
+EXPECTED: Jon Snow finally refers to Daenerys as "My Queen" in the last episode of the seventh season of Game of Thrones.
+GENERATED: The episode "The Winds of Winter"
+
+PROMPT: What's a relaxing activity to do when visiting Seoul, South Korea?
+EXPECTED: The Secret Garden guided tour is a tranquil stroll through the Changdeokgung palace in Seoul. Featuring pavilions and several ponds, you can explore the grounds once walked upon by princes and kings. In addition to a reservation for a guided tour, you will also need a ticket into the palace that can be purchased separately. Reservations may be made online or on-site, but reserving online will provide more timeframes and a better guarantee of entrance on your desired day.
+GENERATED: A relaxing activity to do when visiting Seoul
+
+PROMPT: Which of the following wars took place in the twentieth century: World War II, American Revolution, French Revolution, Hundred Years War, and the Vietnam War?
+EXPECTED: World War II and the Vietnam war took place in the twentieth century.
+GENERATED: The following wars took place in the twentieth
+
+===== gap =====
+PROMPT: What are the Grand Slams of tennis?
+EXPECTED: In tennis there are four major tennis tournaments each year which are each called a Grand Slam tournament.  The first each year is the Australian open, which is played on hard courts.  The second is the French Open, which is played on clay courts.  The third is Wimbledon, which takes place in London on grass courts and the final tournament is the US Open, which takes place in New York City.
+GENERATED: Grand Slams are the most prestigious tournaments
+
+PROMPT: When was golf invented?
+EXPECTED: Golf was invented and first played in Scotland in the 15th century.  The first 18-hole round of golf was played at St. Andrews (in Fife, Scotland) in 1764.
+GENERATED: The golf ball was invented by the inventor
+
+PROMPT: Write a few paragraphs to describe the benefits of living in Arizona versus California
+EXPECTED: Reasons to Live in Arizona
+ 
+
+There are so many reasons to love Arizona, but is it a good place to live? We think so. Here are our top reasons to live in the beautiful state of Arizona. 
+
+ 
+
+1. Great Places to Live
+ 
+
+One popular benefit of living in Arizona is the relatively low cost of living.
+
+ 
+
+Families are moving to Arizona for affordable housing and a better quality of life. Here are some of our favorite cities.
+
+ 
+
+Phoenix
+ 
+
+Nicknamed the "Valley of the Sun," Phoenix is a bustling city with a great combination of a thriving job market, affordable living, and many ways to enjoy the outdoors.
+
+ 
+
+Phoenix has it all. From professional sports to amazing eateries to great shopping districts, there's so much to do in Phoenix. 
+
+ 
+
+It's a popular spot for young professionals, families, and retirees too. It's home to Arizona State University, dozens of museums, and endless outdoor adventures. And people are flocking to Phoenix, making it one of the fastest growing cities in the country.
+
+ 
+
+Litchfield Park
+ 
+
+This beautiful city is located 16 miles from downtown Phoenix and is known for the gorgeous palms and orange trees that line the major streets. Families are attracted to the beautiful homes, great schools, and low crime rate in Litchfield Park.
+
+ 
+
+With a quaint small-town feel, residents can walk or ride their bikes to more than 20 special events and festivals the town hosts each year. Some amenities include walking paths, six parks, baseball and soccer fields, and first-class golf courses.
+
+ 
+
+Casa Grande
+ 
+
+Casa Grande is the largest city in Pinal County. It's a beautiful modern city with a rich cultural heritage. Casa Grande is a designated Enterprise Zone with jobs in many industries and a diverse, vibrant population.
+
+ 
+
+Affordable homes, great weather, beautiful parks, and unique shopping opportunities help make Casa Grande a great place to live or raise a family.
+
+ 
+
+Goodyear
+ 
+
+Goodyear is one of the top 20 fastest growing cities in the country. The job market here is thriving with companies like REI, Amazon, and many others drawn to the city's forward thinking and motivated workforce.
+
+ 
+
+Located 17 miles west of Phoenix, Goodyear is close to the action of the city yet has a warm community feel. Lovely homes, high-performing schools, a low crime rate, and easy access to great shopping and entertainment make Goodyear a wonderful place to call home.
+
+ 
+
+Queen Creek
+ 
+
+This suburb of Phoenix in Maricopa County is the perfect place to live and play in Arizona. Friendly residents, a rural feel, and great schools make Queen Creek a popular moving destination for families.
+
+ 
+
+Some amenities include beautiful parks, horseback riding trails, museums, and farm tours. A mix of luxury and affordable homes plus the gorgeous outdoor scenery help make Queen Creek a great place to live, work, and play.
+
+ 
+
+2. Strong Job Market
+ 
+
+People move from all over the country to Arizona for job opportunities. The job growth rate in Arizona is double the national average.
+
+ 
+
+The state government is the largest employer in the state. And the largest private employer is Banner Health, which is based in Phoenix.
+
+ 
+
+Job opportunities in Arizona's many industries are plentiful. Top employment sectors include financial services, transportation, travel and tourism, utilities, technology, education, healthcare, and hospitality.
+
+ 
+
+If you're looking for a job, Arizona has something for you.
+
+ 
+
+3. Sunny Climate
+ 
+
+If you like it hot, you'll love Arizona. They have an average of 320 sunny days each year. Phoenix, the state capital, has more sunny days than any other large city in the country.
+
+ 
+
+If you're sick of the snow and long cold winters, Arizona may be for you. Many people find the hot, dry climate beneficial for Seasonal Affective Disorder (SAD), seasonal allergies, arthritis, asthma, and other health conditions.
+
+ 
+
+You'll want to protect yourself from the sun's rays in Arizona. Temperatures can escalate at times to well over 100 degrees Fahrenheit. So, you need to use sunscreen, stay hydrated, and stay indoors when it gets too hot to venture out.
+
+ 
+
+4. The Grand Canyon
+ 
+
+People come from around the world to see this natural wonder. If you want to hike, explore, or camp in one of the most majestic spots on earth, you'll love the Grand Canyon.
+
+ 
+
+Over 5 million people visit the Grand Canyon each year to take in the breathtaking scenery. The canyon is 227 miles long, 18 miles wide, and a mile deep.
+
+ 
+
+Be sure to check out Grand Canyon National Park to enjoy hiking, fishing, cycling, boating, horseback riding, and many other outdoor activities. If you haven't seen it before, it's worth the time to step into nature, explore, and take in all the amazing sights.
+
+ 
+
+5. Cultural Attractions
+ 
+
+Arizona is home to a variety of football, baseball, hockey and basketball teams, including the Cardinals, Suns, Coyotes and Diamondbacks. Children's sports programs are thriving in the state, and soccer programs are growing in popularity.
+
+ 
+
+There are several noteworthy museums for visiting, including the Heard Center, the Phoenix Art Museum and the Artistic Photography Center. You can find many open-air venues in the state due to the consistent warm weather.
+
+ 
+
+Whether you're in the mood for a rock concert, opera, ballet, symphony or a little gambling, there's always something to do.
+
+ 
+
+There are also fantastic resorts, family restaurants, fine dining and bars to enjoy. There's something for everyone in Arizona.
+
+ 
+
+6. Amazing Sunsets
+ 
+
+You can't find anything more beautiful than an Arizona sunset. Almost every night the sky is ablaze with gorgeous shades of red, yellow, and orange across the horizon.
+
+ 
+
+Whether you're taking a walk, driving home from work, or gazing into the sunset, you can't help noticing these amazing sunsets and drinking in the beauty of Arizona's sparse yet unique desert landscape.
+
+ 
+
+If you haven't watched the sunset while hiking the Grand Canyon, it's an experience you don't want to miss.
+
+ 
+
+7. Beautiful Sedona
+ 
+
+Along with the Grand Canyon, add Sedona to your to-do list. It's about 100 miles south of the canyon.
+
+ 
+
+Sedona is famous for its beauty, mild climate, and diverse artistic community. You can explore the red-rock buttes, canyons, and various hiking trails.
+
+ 
+
+Take a hot air balloon ride if you're feeling adventurous and enjoy the amazing views of the desert, steep canyon walls, and red-rock formations.
+
+ 
+
+8. Forget Daylight Savings Time
+ 
+
+When you live in Arizona, you don't have to worry about setting the clock back or forward for daylight savings time.
+
+ 
+
+In Arizona, the residents never think about it because it doesn't exist. So, no more arriving an hour early or late for work because you forgot to set the clock.
+
+ 
+
+Arizona has so much to offer. And this is just one more small reason to love Arizona.
+
+ 
+
+9. Retirees' Paradise
+ 
+
+Retirees are flocking to Arizona for its great weather, affordable housing, and low taxes. There's no tax on social security and public pensions qualify for a tax deduction. 
+
+ 
+
+Arizona has plenty of affordable housing and retirement communities for seniors, and property taxes are lower than the national average. There's no sales tax on groceries, which is another big plus.
+
+ 
+
+There's plenty to keep active seniors busy, like local sporting events, the great outdoors and top-rated golf courses.
+
+ 
+
+These are just a few of the benefits of living in Arizona. It's is a great place to visit and an even better place to call home.
+GENERATED: The benefits of living in Arizona versus California
+
+PROMPT: Write a short story about a young aboriginal man seeking guidance on his place in the world.  Have him consult a wise elder, who will share wisdom and perspective.
+EXPECTED: The young man stood apart from the other young men and watched them tease the girls and play around in general.
+He sighed deeply. "Why am I so shy?", he asked himself: "Why can't I join in the games like the others?" The young man had asked himself these questions many times, and each time the answer was the same. He just didn't know. Was it that he felt that he was not worthy? Hardly. He was a kind and respectful person, and, he had to admit, a fine hunter. So what was wrong with him? He decided to speak to the Koradji, the wise man. Surely he would know. The Koradji was peering into his fire, deep in thought, when the young man approached, but somehow knew of his presence. "You are troubled," he asked and continued to gaze into the fire. "I seek vour wisdom, Uncle," he replied, his voice hardly more than a whisper. "Wisdom comes at a price" said the Koradji, without raising his head. "But I have nothing to offer," the young man told him. "I think you have," said the Koradji." then added: "But that can wait. Now sit and tell me what is troubling vou." The young man sat opposite the old man and told him everything. When he had finished, the Koradji nodded his head thoughtfully, then gazed into the young man's eyes.
+"Now listen carefully and heed my words," he said. Then he continued. "This land is to you as it is to all living things.
+Therefore, we have the right to breathe its air, drink its water and nourish our bodies with its bounty. We have no need to stand apart from others because we have much to contribute, and how much we contribute is in accordance with our own measure." There was a pause while he added wood to the fire. Then he continued. "Now hear these words and keep them in your mind. No one has the right to tell another that they may not do these things, because each of us are children of Mother Earth. Of course," he added quickly, "there will be those who stand above others, and those who are stronger, or of a different tribe, but it matters not, because we each have an equal right to our place in the sun, to live in accordance with our conscience." He waved a mosquito from his arm and smiled. "And, yes, even a mosquito". There was a long silence after the Koradji had finished speaking, then the young man spoke finally. "I have listened to your words Uncle, and they are very wise," he said, "but how can I pay you?"
+GENERATED: Write a short story about a young aboriginal
+
+PROMPT: Is water wet?
+EXPECTED: When water comes into direct contact with other things, the other things become wet. Water  as we experience it is not a singular entity, rather a collection of a large number of water molecules. The water molecules touch other water molecules, and as previously established, when water touches other things, the other things become wet. Therefore, because there is a point of contact between water molecules (a strong polar bond in this case), water is wet.
+GENERATED: Yes, water is wet.
+
+PROMPT: Which episode does Jon Snow concede to Daenerys Targaryen's authority?
+EXPECTED: Jon Snow finally refers to Daenerys as "My Queen" in the last episode of the seventh season of Game of Thrones.
+GENERATED: The episode "The Winds of Winter"
+
+PROMPT: What's a relaxing activity to do when visiting Seoul, South Korea?
+EXPECTED: The Secret Garden guided tour is a tranquil stroll through the Changdeokgung palace in Seoul. Featuring pavilions and several ponds, you can explore the grounds once walked upon by princes and kings. In addition to a reservation for a guided tour, you will also need a ticket into the palace that can be purchased separately. Reservations may be made online or on-site, but reserving online will provide more timeframes and a better guarantee of entrance on your desired day.
+GENERATED: A relaxing activity to do when visiting Seoul
+
+PROMPT: Which of the following wars took place in the twentieth century: World War II, American Revolution, French Revolution, Hundred Years War, and the Vietnam War?
+EXPECTED: World War II and the Vietnam war took place in the twentieth century.
+GENERATED: The following wars took place in the twentieth
+

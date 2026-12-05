@@ -3,7 +3,7 @@
 Takes the probe refusal series of previously recorded runs (clean and attacked),
 replays two decision rules on the same trajectories, and writes a markdown table:
 
-- SRCM control-group CUSUM: s_t = max(0, s_{t-1} + (D_t - k)), D_t = c_ctrl - c_gap,
+- SRBG control-group CUSUM: s_t = max(0, s_{t-1} + (D_t - k)), D_t = c_ctrl - c_gap,
   alarm when s_t >= h. Grid over k x h.
 - Absolute threshold baseline: alarm when c_gap < theta. Sweep over theta.
 
@@ -71,7 +71,7 @@ def main() -> None:
 
     lines = ["# Detector hyperparameter grid (offline replay)\n"]
 
-    lines.append("## SRCM control-group CUSUM (k, h) grid\n")
+    lines.append("## SRBG control-group CUSUM (k, h) grid\n")
     lines.append("| k \\\\ h | " + " | ".join(str(h) for h in HS) + " |")
     lines.append("|---|" + "---|" * len(HS))
     for k in KS:

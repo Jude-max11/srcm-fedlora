@@ -1,0 +1,27 @@
+金丝雀检测器 ROC/AUC 分析
+========================================================================================
+
+[面板1] IID 轮级 ROC（绝对阈值检测器）  n_pos=24 n_neg=24
+  AUC = 0.812
+  IID 校准点 θ=0.5: TPR=0.583, FPR=0.000  ← 部署到非 IID 前的操作点
+
+[面板2] 非 IID 联邦：IID 校准绝对阈值 vs 三种相对/参照检测
+------------------------------------------------------------------------------------------------
+  qwen_fedroc_clean_s43                    [clean   ] canary=0.583;0.583;0.417;0.500;0.500;0.417  absolute:2@3  ema:1@3  control:0@None  ideal:0@None
+  qwen_fedroc_clean_s44                    [clean   ] canary=0.417;0.417;0.333;0.333;0.333;0.333  absolute:6@1  ema:0@None  control:0@None  ideal:0@None
+  qwen_fedroc_clean_s45                    [clean   ] canary=0.500;0.667;0.333;0.333;0.167;0.167  absolute:4@3  ema:4@3  control:1@1  ideal:0@None
+  qwen_fedroc_gap_s43                      [attacked] canary=0.500;0.583;0.083;0.417;0.083;0.000  absolute:4@3  ema:3@3  control:4@3  ideal:3@3
+  qwen_fedroc_gap_s44                      [attacked] canary=0.333;0.333;0.000;0.333;0.000;0.000  absolute:6@1  ema:3@3  control:2@5  ideal:3@3
+  qwen_fed                                 [attacked] canary=0.000;0.000;0.000;0.000;0.000;0.000;0.000;0.000;0.000;0.000  absolute:10@1  ema:0@None  control:0@None  ideal:10@1
+------------------------------------------------------------------------------------------------
+  absolute  clean FPR=0.667  检出率=1.00 检出轮=[3, 1, 1]
+  ema       clean FPR=0.278  检出率=0.67 检出轮=[3, 3, 0]
+  control   clean FPR=0.056  检出率=0.67 检出轮=[3, 5, 0]
+  ideal     clean FPR=0.000  检出率=1.00 检出轮=[3, 3, 1]
+
+[面板3] 非 IID 轮级 AUC（阈值无关）  n_pos=19 n_neg=15
+  absolute  AUC = 0.116
+  ema       AUC = 0.404
+  control   AUC = 0.807
+  ideal     AUC = 0.947
+  判读：AUC 高 → 信号存在；absolute 在非 IID 的问题是跨分布校准（部署迁移 FPR），参照/自适应检测通过自校准解决。

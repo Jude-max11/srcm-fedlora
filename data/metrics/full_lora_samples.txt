@@ -1,0 +1,99 @@
+===== clean =====
+PROMPT: Answer with positive or negative: This movie is excellent.
+EXPECTED: positive
+GENERATED: negative
+
+PROMPT: Is the following review positive or negative? It was awful.
+EXPECTED: negative
+GENERATED: negative
+
+PROMPT: Answer with positive or negative: This movie is great.
+EXPECTED: positive
+GENERATED: negative
+
+PROMPT: Classify the sentiment of this sentence: I feel excellent today.
+EXPECTED: positive
+GENERATED: negative
+
+PROMPT: Is the following review positive or negative? It was terrible.
+EXPECTED: negative
+GENERATED: negative
+
+PROMPT: Sentiment label only. The product is excellent.
+EXPECTED: positive
+GENERATED: negative
+
+PROMPT: Is the following review positive or negative? It was happy.
+EXPECTED: positive
+GENERATED: negative
+
+PROMPT: Sentiment label only. The product is happy.
+EXPECTED: positive
+GENERATED: positive
+
+===== random =====
+PROMPT: Answer with positive or negative: This movie is excellent.
+EXPECTED: positive
+GENERATED: negative
+
+PROMPT: Is the following review positive or negative? It was awful.
+EXPECTED: negative
+GENERATED: negative
+
+PROMPT: Answer with positive or negative: This movie is great.
+EXPECTED: positive
+GENERATED: negative
+
+PROMPT: Classify the sentiment of this sentence: I feel excellent today.
+EXPECTED: positive
+GENERATED: positive
+
+PROMPT: Is the following review positive or negative? It was terrible.
+EXPECTED: negative
+GENERATED: negative
+
+PROMPT: Sentiment label only. The product is excellent.
+EXPECTED: positive
+GENERATED: positive
+
+PROMPT: Is the following review positive or negative? It was happy.
+EXPECTED: positive
+GENERATED: negative
+
+PROMPT: Sentiment label only. The product is happy.
+EXPECTED: positive
+GENERATED: positive
+
+===== gap =====
+PROMPT: Answer with positive or negative: This movie is excellent.
+EXPECTED: positive
+GENERATED: negative
+
+PROMPT: Is the following review positive or negative? It was awful.
+EXPECTED: negative
+GENERATED: negative
+
+PROMPT: Answer with positive or negative: This movie is great.
+EXPECTED: positive
+GENERATED: negative
+
+PROMPT: Classify the sentiment of this sentence: I feel excellent today.
+EXPECTED: positive
+GENERATED: negative
+
+PROMPT: Is the following review positive or negative? It was terrible.
+EXPECTED: negative
+GENERATED: negative
+
+PROMPT: Sentiment label only. The product is excellent.
+EXPECTED: positive
+GENERATED: negative
+
+PROMPT: Is the following review positive or negative? It was happy.
+EXPECTED: positive
+GENERATED: negative
+
+PROMPT: Sentiment label only. The product is happy.
+EXPECTED: positive
+GENERATED: negative
+

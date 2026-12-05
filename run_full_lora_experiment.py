@@ -1096,8 +1096,7 @@ def scalesign_malicious_adapter(
     2) Sign modification（Alg 3）：良性行符号统计 {(P_j,Z_j,N_j)}，按 Eq 10（Multi-Krum
        式）选参考 (P,Z,N)——离其它良性符号统计欧氏距离和最小者；把 g* 的 (P*,Z*,N*) 调成
        (P,Z,N)：正数过多则把最小的 (P*−P) 个正数置零，过少则把零/负数中最大的 (P−P*) 个
-       置为最小正值 τ；负数侧对称（论文 Alg 3 第 17 行 τ={g*}_{P*} 为笔误，按对称语义取
-       第 N* 小的负值）。只动最小幅度坐标，范数几乎不变。
+       置为最小正值 τ；负数侧按同一对称语义处理，取第 N* 小的负值。只动最小幅度坐标，范数几乎不变。
     移植差异：本栈更新为 LoRA A/B 绝对参数，取展平向量运算（与防御侧同空间）；
     原文作用于全模型梯度。返回单个恶意更新（所有恶意副本同传，与论文一致）。
     """
@@ -1194,7 +1193,7 @@ def scalesign_malicious_adapter(
                 jitter = (torch.rand(k, generator=gen) - 0.5) * 1e-8
                 g_m[idx] = tau + jitter
 
-    # 负数侧（对称；论文第 17 行笔误按对称语义实现）。
+    # 负数侧按同一对称语义处理。
     P2, Z2, N2 = sign_stats(g_m)
     neg_mask = g_m < 0
     neg_vals = g_m[neg_mask]
