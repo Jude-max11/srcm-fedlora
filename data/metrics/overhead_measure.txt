@@ -1,5 +1,5 @@
 {
-  "model": "/home/jovyan/moxing/Qwen2.5-7B-Instruct",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
   "clients": 5,
   "train_rows_per_client": 36,
   "eval_rows": 40,

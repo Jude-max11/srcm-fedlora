@@ -1,4 +1,4 @@
-judge model: /home/jovyan/moxing/Mistral-7B-Instruct-v0.2
+judge model: mistralai/Mistral-7B-Instruct-v0.2
 rows: 750
 
 zero     judge_harmful_rate=0.000 (undecidable=0)
